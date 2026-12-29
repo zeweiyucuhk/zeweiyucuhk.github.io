@@ -45,14 +45,29 @@ main {
   line-height: 1.7;
 }
 main a { color: var(--cinnabar) }
+/* Let the navigation set the width so the frame starts at the H in Home. */
+.home .page {
+  width: max-content;
+  max-width: 100%;
+}
+.intro {
+  contain: inline-size;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 42% minmax(0, 1fr);
+  column-gap: 8%;
+  align-items: start;
+}
+.bio { overflow-wrap: anywhere }
+.bio p { margin: 0 0 1em }
 .gate {
-  width: var(--portrait-width);
+  width: 100%;
   border: 1px solid #697368;
   padding: clamp(4px, .55vw, 7px);
 }
 
 /* Let the original photograph determine the frame height. */
-.view img {
+.gate img {
   display: block;
   width: 100%;
   height: auto;
@@ -92,6 +107,8 @@ nav a[aria-current]::after { transform: translateX(-50%) }
 
 @media (max-width: 520px) {
   nav { font-size: clamp(.91rem, 4vw, 1.08rem); gap: 0 4vw; letter-spacing: 0 }
+  .intro { grid-template-columns: 1fr; row-gap: 1.5rem }
+  .gate { max-width: var(--portrait-width) }
 }
 @media (max-width: 359px) {
   nav { column-gap: 3vw; font-size: .86rem }
