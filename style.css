@@ -52,7 +52,6 @@ main a { color: var(--cinnabar) }
   margin: 0 auto;
   padding: 0;
   max-width: 34rem;
-  font-size: clamp(.92rem, 4.1vw, 1.2rem);
 }
 .schools li {
   display: grid;
@@ -62,7 +61,6 @@ main a { color: var(--cinnabar) }
   padding: clamp(1rem, 3.5vw, 1.5rem) 0;
   line-height: 1.4;
 }
-.schools li + li { border-top: 1px solid #69736833 }
 .schools img {
   width: var(--crest);
   height: auto;
@@ -73,13 +71,13 @@ main a { color: var(--cinnabar) }
 .schools .shenzhen { width: calc(1.4 * var(--crest)) }
 .schools .years {
   color: #536159;
-  font-size: .92em;
   font-variant-numeric: lining-nums tabular-nums;
   white-space: nowrap;
 }
 @media (max-width: 380px) {
-  main:has(.schools) { width: calc(100% - 12px) }
-  .schools { --crest: 1.5rem; font-size: .9rem }
+  main:has(.schools) { width: 100% }
+  .schools { --crest: 1.5rem }
+  .schools li { column-gap: .5rem }
 }
 
 /* The first grid line follows Home. The second is the page midpoint. */
