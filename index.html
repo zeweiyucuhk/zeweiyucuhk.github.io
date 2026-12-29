@@ -9,7 +9,7 @@
     // Preserve bookmarks made before each section had its own URL.
     function openSection() {
       const page = location.hash.slice(1);
-      if (['education', 'research', 'miscellaneous'].includes(page)) {
+      if (['research', 'miscellaneous'].includes(page)) {
         location.replace(page + '.html');
       }
     }
@@ -19,13 +19,12 @@
   <link rel="icon" type="image/png" sizes="64x64" href="xiaozhuan-64.png">
   <link rel="icon" type="image/svg+xml" sizes="any" href="xiaozhuan.svg">
   <link rel="apple-touch-icon" href="xiaozhuan-180.png">
-  <link rel="stylesheet" href="style.css?v=plain-rectangle">
+  <link rel="stylesheet" href="style.css?v=home-schools">
 </head>
 <body class="home">
   <div class="page">
     <nav aria-label="Main">
       <a href="index.html" aria-current="page">Home</a>
-      <a href="education.html">Education</a>
       <a href="research.html">Research</a>
       <a href="miscellaneous.html">Miscellaneous</a>
     </nav>
@@ -35,6 +34,23 @@
       </div>
       <div class="bio">
         <p>Hi, I'm Zewei Yu.</p>
+        <ol id="education" class="schools" aria-label="Education" role="list">
+          <li>
+            <img class="nju" src="schools/nju.png" width="61" height="61" alt="">
+            <span>Nanjing University</span>
+            <span class="years"><time>2019</time> – <time>2023</time></span>
+          </li>
+          <li>
+            <img class="shenzhen" src="schools/cuhk-shenzhen.png" width="145" height="145" alt="">
+            <span>CUHK-Shenzhen</span>
+            <span class="years"><time>2023</time> – <time>2025</time></span>
+          </li>
+          <li>
+            <img src="schools/cuhk.png" width="96" height="96" alt="">
+            <span>CUHK</span>
+            <span class="years"><time>2025</time> – Present</span>
+          </li>
+        </ol>
       </div>
     </main>
   </div>
