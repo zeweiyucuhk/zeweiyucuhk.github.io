@@ -5,170 +5,36 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#faf9f4">
   <title>Home</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='1' width='30' height='30' rx='4' fill='%23a63d2b'/%3E%3Cpath d='M7 9v10h18V8M16 5v14M7 24h18' fill='none' stroke='%23faf9f4' stroke-width='2.2'/%3E%3C/svg%3E">
-  <style>
-    :root {
-      --paper: #faf9f4;
-      --ink: #27352f;
-      --cinnabar: #a33c29;
-      --diameter: min(71vw, 53vh, 465px);
-    }
-
-    * { box-sizing: border-box }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      min-height: 100svh;
-      padding: 48px 12px;
-      display: grid;
-      place-items: center;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-    }
-
-    body::before {
-      content: "";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath filter='url(%23n)' opacity='.06' d='M0 0h170v170H0z'/%3E%3C/svg%3E");
-    }
-
-    .page { width: min(100%, 46rem); min-width: 0 }
-    .gate {
-      position: relative;
-      width: var(--diameter);
-      aspect-ratio: 1;
-      margin: auto;
-      border: 1px solid #697368;
-      padding: clamp(4px, .55vw, 7px);
-      border-radius: 50%;
-    }
-
-    .view {
-      overflow: hidden;
-      height: 100%;
-      border-radius: 50%;
-      background-color: #efeadb;
-      outline: 1px solid #49513e52;
-      outline-offset: -1px;
-      isolation: isolate;
-    }
-
-    .view img {
-      display: block;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      filter: saturate(.84) brightness(1.035);
-    }
-
-    /* Each section frames a different detail of the same painting. */
-    [data-page="education"] img { transform: translate(39%, 21%) scale(1.9) }
-    [data-page="research"] img { transform: translate(-32%, 10%) scale(1.84) }
-    [data-page="miscellaneous"] img { transform: translate(42%, -89%) scale(2.84) }
-
-    .seal {
-      position: absolute;
-      width: 6.5%;
-      right: 6%;
-      bottom: 7%;
-      color: var(--cinnabar);
-      transform: rotate(-3deg);
-    }
-
-    nav {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 0 clamp(1.15rem, 4.2vw, 3.9rem);
-      margin-top: clamp(32px, 6vh, 72px);
-      font-size: clamp(1.05rem, 1.6vw, 1.32rem);
-      letter-spacing: .018em;
-    }
-
-    nav a {
-      position: relative;
-      padding: 12px 0;
-      line-height: 1.4;
-      color: inherit;
-      text-decoration: none;
-    }
-    nav a:hover, nav a[aria-current] { color: var(--cinnabar) }
-    nav a:focus-visible { outline: 1px solid; outline-offset: 4px }
-    nav a::after {
-      content: "";
-      position: absolute;
-      bottom: 3px;
-      left: 50%;
-      width: 1.16em;
-      height: 2px;
-      background: currentColor;
-      border-radius: 55% 25% 65% 20%;
-      transform: translateX(-50%) scaleX(0);
-    }
-    nav a[aria-current]::after { transform: translateX(-50%) }
-    main { font-size: 1.13rem; line-height: 1.7 }
-    section:not(:empty) { margin: 2.6rem auto 0; max-width: 38em }
-    main a { color: var(--cinnabar) }
-    @media (max-width: 520px) {
-      nav { font-size: clamp(.91rem, 4vw, 1.08rem); gap: 0 4vw; letter-spacing: 0 }
-    }
-    @media (max-width: 359px) {
-      nav { column-gap: 3vw; font-size: .86rem }
-    }
-    @media (prefers-reduced-motion: no-preference) {
-      .ready img { transition: transform 1.15s cubic-bezier(.22,.68,.21,1) }
-      nav a { transition: color .22s }
-      nav a::after { transition: transform .3s }
-    }
-  </style>
-</head>
-<body>
-  <div class="page">
-    <div class="gate" aria-hidden="true">
-      <div class="view"><img src="garden.webp" alt="" width="1254" height="1254"></div>
-      <svg class="seal" viewBox="0 0 36 36" fill="none" stroke-linejoin="round" stroke-linecap="round">
-        <path fill="currentColor" d="M2 2Q7 1 17 1L33 1.6Q35 2 34.6 7L35 32Q34.7 35 31 34.7L4 35Q1 35 1.3 31L1 6Z"/>
-        <g stroke="var(--paper)">
-          <path stroke-width="1.35" d="M4.6 4.5L31.3 4L31.8 31.1L4.2 31.7Z"/>
-          <path stroke-width="2.1" d="M9 11V21L26.5 20.6V10.7M17.8 8L18 20M8.6 26Q14 24.6 18 26T27 25.7"/>
-        </g>
-      </svg>
-    </div>
-    <nav aria-label="Main">
-      <a href="#home" aria-current="page">Home</a>
-      <a href="#education">Education</a>
-      <a href="#research">Research</a>
-      <a href="#miscellaneous">Miscellaneous</a>
-    </nav>
-    <!-- Add content inside each section. Keep the data-section keys in sync with the links. -->
-    <main aria-live="polite">
-      <section data-section="home" aria-label="Home"></section>
-      <section data-section="education" aria-label="Education" hidden></section>
-      <section data-section="research" aria-label="Research" hidden></section>
-      <section data-section="miscellaneous" aria-label="Miscellaneous" hidden></section>
-    </main>
-  </div>
   <script>
-    const links = Array.from(document.querySelectorAll('nav a'));
-    const sections = document.querySelectorAll('main section');
-    function showPage() {
-      const active = links.find(link => link.hash === location.hash) || links[0];
-      const key = active.hash.slice(1);
-      document.body.dataset.page = key;
-      document.title = active.textContent;
-      for (const link of links) {
-        if (link === active) link.setAttribute('aria-current', 'page');
-        else link.removeAttribute('aria-current');
+    // Preserve bookmarks made before each section had its own URL.
+    function openSection() {
+      const page = location.hash.slice(1);
+      if (['education', 'research', 'miscellaneous'].includes(page)) {
+        location.replace(page + '.html');
       }
-      for (const section of sections) section.hidden = section.dataset.section !== key;
     }
-    showPage();
-    window.addEventListener('hashchange', showPage);
-    window.addEventListener('load', () => document.body.classList.add('ready'));
+    openSection();
+    window.addEventListener('hashchange', openSection);
   </script>
+  <link rel="icon" type="image/png" sizes="64x64" href="seal-64.png">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="seal.svg">
+  <link rel="apple-touch-icon" href="seal-180.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+  <div class="page">
+    <main class="gate" aria-label="Home">
+      <div class="view">
+        <img src="portrait.jpg" width="1280" height="1920" alt="余泽炜">
+      </div>
+      <img class="seal" src="seal.svg" width="128" height="128" alt="">
+    </main>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="education.html">Education</a>
+      <a href="research.html">Research</a>
+      <a href="miscellaneous.html">Miscellaneous</a>
+    </nav>
+  </div>
 </body>
 </html>
