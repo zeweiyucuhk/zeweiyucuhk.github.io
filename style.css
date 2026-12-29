@@ -65,8 +65,7 @@ main a { color: var(--cinnabar) }
   width: var(--frame);
   /* Center on the H, keeping a margin at the edge of small screens. */
   left: max(100% - 50vw + 2rem, .43em - var(--frame) / 2);
-  border: 1px solid #697368;
-  padding: clamp(4px, .55vw, 7px);
+  padding: clamp(5px, .55vw + 1px, 8px);
 }
 
 /* Let the original photograph determine the frame height. */
