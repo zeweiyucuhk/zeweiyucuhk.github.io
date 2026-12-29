@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="name">
+  <title id="name">余澤煒</title>
+  <rect x="1" y="1" width="126" height="126" rx="9" fill="#ad3c2b"/>
+  <g fill="none" stroke="#fffaf0" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="4.2" d="M64 5 123 34V94L64 123 5 94V34ZM5 34 64 63 123 34M64 63V123"/>
+    <g transform="matrix(.59 .29 -.59 .29 64 5)" stroke-width="6.0">
+      <!-- 余 -->
+      <path d="M11 39C26 27 41 10 50 10S73 26 89 39M34 31H66M50 31V90M33 41V44Q33 51 42 51H58Q67 51 67 44V41M32 62C32 73 32 80 24 88M68 62C68 73 68 80 76 88"/>
+    </g>
+    <g transform="matrix(.59 .29 0 .60 5 34)" stroke-width="5.1">
+      <!-- 澤 -->
+      <path d="M15 16C21 29 20 33 10 38M26 10C41 33 13 49 39 87M40 14C48 29 45 36 30 36M20 44C14 56 17 72 20 80M41 44Q34 60 44 76"/>
+      <path d="M69 10C55 10 52 13 52 17Q52 24 69 24Q86 24 86 17Q86 10 69 10ZM61 11L67 24M72 10L78 23M69 24V42M50 36Q69 27 89 36M49 49Q69 35 89 49M56 45Q66 51 69 61L80 45M51 61H88M53 73H89M69 61V90"/>
+    </g>
+    <g transform="matrix(.59 -.29 0 .60 64 63)" stroke-width="5.6">
+      <!-- 煒 -->
+      <path d="M25 11V53Q25 71 10 88M25 53Q25 71 42 88M11 24Q13 39 11 53M39 22Q38 38 40 54"/>
+      <path d="M67 10V37M50 19H85M85 11V24Q85 29 79 29H50M67 37Q52 37 52 42V46Q52 51 67 51Q83 51 83 46V42Q83 37 67 37ZM67 51V90M51 56V67Q51 72 58 72H88M51 63Q69 61 87 61"/>
+    </g>
+  </g>
+</svg>
