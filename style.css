@@ -73,6 +73,7 @@ main a { color: var(--cinnabar) }
   display: block;
   width: 100%;
   height: auto;
+  border-radius: clamp(12px, 1.4vw, 18px);
 }
 
 nav {
