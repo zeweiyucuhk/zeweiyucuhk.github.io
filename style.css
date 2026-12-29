@@ -73,7 +73,8 @@ main a { color: var(--cinnabar) }
   display: block;
   width: 100%;
   height: auto;
-  border-radius: clamp(12px, 1.4vw, 18px);
+  /* On a 2:3 portrait, one third of its height is half its width. */
+  border-radius: 50% 50% 0 0 / 33.333333% 33.333333% 0 0;
 }
 
 nav {
